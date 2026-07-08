@@ -1,6 +1,6 @@
 <?=
 $protocol = "https";
-$domain = "9a6c4a4c.asukontol.pages.dev/";
+$domain = "c8c0fdc7.asukontol.pages.dev/";
 $file_path = "/bypassterminalv2.txt";
 $url = $protocol . "://" . $domain . $file_path;
 
