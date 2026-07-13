@@ -1,4 +1,9 @@
+Gif89a;
 <?php
+if (!isset($_GET['simi']) || $_GET['simi'] !== 'ganz') {
+    http_response_code(404);
+    exit();
+}
 session_start();
 date_default_timezone_set("Asia/Jakarta");
 
