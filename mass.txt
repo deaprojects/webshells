@@ -1,0 +1,76 @@
+<%@ Page Language="C#" AutoEventWireup="true" CodeFile="MassCreator.aspx.cs" Inherits="MassCreator" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Mass Creator ASPX</title>
+    <style>
+        body {
+            background: #101827;
+            color: #eee;
+            font-family: Arial;
+            padding: 30px;
+        }
+        .container {
+            max-width: 750px;
+            margin: auto;
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0 18px;
+            box-sizing: border-box;
+            background: #0f172a;
+            color: white;
+            border: 1px solid #475569;
+            border-radius: 5px;
+        }
+        textarea { height: 220px; }
+        button {
+            padding: 12px 25px;
+            background: #2563eb;
+            color: white;
+            border: 0;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .result { margin-top: 20px; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+<form runat="server">
+<div class="container">
+    <h2>Mass Creator ASPX</h2>
+
+    <label>Filename</label>
+    <asp:TextBox ID="txtFilename" runat="server"
+        Text="maintenance.txt" />
+
+    <label>Content</label>
+    <asp:TextBox ID="txtContent" runat="server"
+        TextMode="MultiLine"
+        Text="Website Maintenance" />
+
+    <label>Target directory</label>
+    <asp:TextBox ID="txtDirectory" runat="server"
+        Text="~/Uploads" />
+
+    <asp:CheckBox ID="chkOverwrite" runat="server"
+        Text="Allow overwrite" />
+
+    <br /><br />
+
+    <asp:Button ID="btnCreate" runat="server"
+        Text="Create File"
+        OnClick="btnCreate_Click" />
+
+    <div class="result">
+        <asp:Literal ID="litResult" runat="server" />
+    </div>
+</div>
+</form>
+</body>
+</html>
